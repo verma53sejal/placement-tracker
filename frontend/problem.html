@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Problem | PlacementTracker</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body id="problem-page">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">PlacementTracker</div>
+        <nav class="nav">
+          <a href="/dashboard.html">Dashboard</a>
+          <button id="logout" type="button">Logout</button>
+        </nav>
+      </div>
+    </header>
+    <main class="shell page">
+      <p id="message" class="message"></p>
+      <section class="workspace">
+        <article class="problem-copy panel">
+          <span id="difficulty" class="badge"></span>
+          <h1 id="title">Problem</h1>
+          <p id="description" class="muted"></p>
+          <h3>Sample</h3>
+          <div class="case-box">
+            <pre>Input: <span id="sample-input"></span>
+Output: <span id="sample-output"></span></pre>
+          </div>
+        </article>
+        <section class="editor-pane panel">
+          <div class="form">
+            <label>Language
+              <select id="language">
+                <option value="cpp">C++ 17</option>
+                <option value="javascript">JavaScript</option>
+                <option value="python">Python 3</option>
+              </select>
+            </label>
+            <label>Code
+              <textarea id="code" spellcheck="false"></textarea>
+            </label>
+            <div class="button-row">
+              <button id="run" class="btn secondary" type="button">Run</button>
+              <button id="submit" class="btn" type="button">Submit</button>
+            </div>
+          </div>
+          <h3 style="margin-top: 18px;">Results</h3>
+          <div id="results"></div>
+        </section>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

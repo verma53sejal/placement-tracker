@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-darkBg: #1a1a1a;
+  --color-darkCard: #2d2d2d;
+  --color-accentGold: #ffa116;
+}
+
+body {
+  background-color: var(--color-darkBg);
+  color: #e5e5e5;
+}
+
+/* Custom Scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-darkCard); 
+}
+::-webkit-scrollbar-thumb {
+  background: #555; 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #888; 
+}

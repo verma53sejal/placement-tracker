@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login | PlacementTracker</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="center">
+      <section class="auth-card panel">
+        <h1>Login</h1>
+        <p class="muted">Sign in to solve problems and submit code.</p>
+        <form id="login-form" class="form">
+          <label>Email
+            <input id="email" type="email" autocomplete="email" required>
+          </label>
+          <label>Password
+            <input id="password" type="password" autocomplete="current-password" required>
+          </label>
+          <button class="btn" type="submit">Log In</button>
+          <p id="message" class="message"></p>
+        </form>
+        <p class="muted">New here? <a href="/register.html">Create an account</a>.</p>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

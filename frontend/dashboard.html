@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dashboard | PlacementTracker</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body id="dashboard-page">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">PlacementTracker</div>
+        <nav class="nav">
+          <a href="/dashboard.html">Dashboard</a>
+          <button id="logout" type="button">Logout</button>
+        </nav>
+      </div>
+    </header>
+    <main class="shell page">
+      <h1 id="welcome">Dashboard</h1>
+      <p id="message" class="message"></p>
+      <section class="grid">
+        <div class="stat panel"><span class="muted">Solved</span><strong id="solved">0</strong></div>
+        <div class="stat panel"><span class="muted">Credits</span><strong id="credits">0</strong></div>
+        <div class="stat panel"><span class="muted">Streak</span><strong id="streak">0</strong></div>
+      </section>
+      <h2 style="margin-top: 28px;">Problems</h2>
+      <section id="problem-list" class="problem-list"></section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Register | PlacementTracker</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="center">
+      <section class="auth-card panel">
+        <h1>Register</h1>
+        <p class="muted">Create an account and start practicing.</p>
+        <form id="register-form" class="form">
+          <label>Username
+            <input id="username" type="text" autocomplete="username" required>
+          </label>
+          <label>Email
+            <input id="email" type="email" autocomplete="email" required>
+          </label>
+          <label>Password
+            <input id="password" type="password" autocomplete="new-password" minlength="6" required>
+          </label>
+          <button class="btn" type="submit">Create Account</button>
+          <p id="message" class="message"></p>
+        </form>
+        <p class="muted">Already have an account? <a href="/login.html">Log in</a>.</p>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
